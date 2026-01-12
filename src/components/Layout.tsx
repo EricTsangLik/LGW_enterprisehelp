@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link, Outlet } from 'react-router-dom';
+import WhatsAppButton from './WhatsAppButton';
 
 const Layout: React.FC = () => {
   return (
@@ -25,6 +26,8 @@ const Layout: React.FC = () => {
       <main className="main-content">
         <Outlet />
       </main>
+
+      <WhatsAppButton />
 
       <footer>
         <div className="container">

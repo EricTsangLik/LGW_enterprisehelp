@@ -88,46 +88,114 @@ const Registration: React.FC = () => {
           <h2 className="section-title">成立公司優惠計劃</h2>
           <div className="pricing-grid">
             <div className="pricing-card">
-              <h3>自助註冊</h3>
-              <div className="price">HK$800<span>/起</span></div>
-              <p>適合熟悉流程的創業者</p>
+              <h3>基本註冊計劃</h3>
+              <div className="price">HK$5,800<span>/起</span></div>
+              <p>適合無需實體綠盒及地址的客戶</p>
               <ul className="features-list">
-                <li>編製成立文件</li>
-                <li>提交政府申請</li>
+                <li>公司註冊及商業登記</li>
+                <li>包含政府費用</li>
                 <li>電子版證書 (CI & BR)</li>
                 <li>電子版章程</li>
-                <li>*不包政府費用</li>
+                <li>首年公司秘書服務</li>
               </ul>
               <Link to="/contact" className="btn">立即申請</Link>
             </div>
             <div className="pricing-card featured">
-              <h3>標準創業套裝</h3>
-              <div className="price">HK$3,500<span>/起</span></div>
-              <p>一站式無憂開公司</p>
+              <h3>綠盒套裝</h3>
+              <div className="price">HK$6,500<span>/起</span></div>
+              <p>包含實體綠盒，正規營運必備</p>
               <ul className="features-list">
-                <li>包含自助註冊所有項目</li>
+                <li>包含基本計劃所有項目</li>
                 <li>實體綠盒全套</li>
-                <li>首年公司秘書服務</li>
-                <li>銀行開戶預約</li>
-                <li>*不包政府費用</li>
+                <li>(鋼印、簽名章、股票簿)</li>
+                <li>法定紀錄冊</li>
+                <li>銀行開戶協助</li>
               </ul>
               <Link to="/contact" className="btn">立即申請</Link>
             </div>
             <div className="pricing-card">
-              <h3>虛擬辦公室套裝</h3>
-              <div className="price">HK$5,500<span>/起</span></div>
-              <p>建立專業商業形象</p>
+              <h3>全面創業套裝</h3>
+              <div className="price">HK$7,888<span>/起</span></div>
+              <p>一站式服務，建立專業形象</p>
               <ul className="features-list">
-                <li>包含標準套裝所有項目</li>
+                <li>包含綠盒套裝所有項目</li>
                 <li>首年註冊地址服務</li>
                 <li>代收政府及商業信件</li>
-                <li>免費會議室使用 (每月2小時)</li>
-                <li>*不包政府費用</li>
+                <li>專人通知信件接收</li>
               </ul>
               <Link to="/contact" className="btn">立即申請</Link>
             </div>
           </div>
           <p style={{ textAlign: 'center', marginTop: '1rem', color: '#666', fontSize: '0.9rem' }}>* 政府費用 (商業登記費) 會隨政府政策調整，實報實銷。</p>
+        </div>
+      </section>
+
+      {/* Package Comparison Section */}
+      <section className="section">
+        <div className="container">
+          <h2 className="section-title">成立公司計劃比較</h2>
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '20px', backgroundColor: 'white', boxShadow: '0 2px 15px rgba(0,0,0,0.05)' }}>
+              <thead>
+                <tr style={{ backgroundColor: '#2c3e50', color: 'white' }}>
+                  <th style={{ padding: '15px', textAlign: 'left', minWidth: '150px' }}>服務項目</th>
+                  <th style={{ padding: '15px', textAlign: 'center', minWidth: '120px' }}>基本註冊計劃</th>
+                  <th style={{ padding: '15px', textAlign: 'center', minWidth: '120px', backgroundColor: '#C6A969' }}>綠盒套裝 (推薦)</th>
+                  <th style={{ padding: '15px', textAlign: 'center', minWidth: '120px' }}>全面創業套裝</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>公司註冊及商業登記</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>包含政府費用</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>電子版證書 (CI & BR)</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>首年公司秘書服務</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>實體綠盒全套</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>銀行開戶協助</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>註冊地址服務</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>代收政府及商業信件</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 

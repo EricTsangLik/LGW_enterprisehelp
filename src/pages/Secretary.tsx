@@ -129,6 +129,75 @@ const Secretary: React.FC = () => {
         </div>
       </section>
 
+      {/* Package Comparison Section */}
+      <section className="section">
+        <div className="container">
+          <h2 className="section-title">秘書服務詳細比較</h2>
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '20px', backgroundColor: 'white', boxShadow: '0 2px 15px rgba(0,0,0,0.05)' }}>
+              <thead>
+                <tr style={{ backgroundColor: '#2c3e50', color: 'white' }}>
+                  <th style={{ padding: '15px', textAlign: 'left', minWidth: '150px' }}>服務項目</th>
+                  <th style={{ padding: '15px', textAlign: 'center', minWidth: '120px' }}>單次服務</th>
+                  <th style={{ padding: '15px', textAlign: 'center', minWidth: '120px', backgroundColor: '#C6A969' }}>標準秘書套餐 (熱門)</th>
+                  <th style={{ padding: '15px', textAlign: 'center', minWidth: '120px' }}>尊尚秘書套餐</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>出任公司名義秘書</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>代交週年申報表 (NAR1)</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>更新商業登記證 (BR)</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>保管法定紀錄冊</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>重要控制人 (SCR) 服務</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>需另加費</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>更改公司資料服務</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>單次收費</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>每項收費</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>無限次</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>協助開設銀行戶口</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>優先處理所有文件</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>-</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#27ae60' }}>✓</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       {/* Why Us */}
       <section className="section section-bg">
         <div className="container">
