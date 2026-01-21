@@ -152,7 +152,7 @@ const Taxation: React.FC = () => {
                 </tr>
                 <tr style={{ borderBottom: '1px solid #eee' }}>
                   <td style={{ padding: '15px' }}>級別 B</td>
-                  <td style={{ padding: '15px' }}>2100萬 - $500萬</td>
+                  <td style={{ padding: '15px' }}>$100萬 - $500萬</td>
                   <td style={{ padding: '15px' }}>1000 筆以下</td>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>$5,000 起</td>
                 </tr>

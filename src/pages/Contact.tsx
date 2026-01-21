@@ -22,7 +22,7 @@ const Contact: React.FC = () => {
           </div>
           <div style={{ marginBottom: '1.5rem' }}>
             <h3 style={{ fontSize: '1.1rem', color: '#333' }}>電話</h3>
-            <p>(852) 1234 5678</p>
+            <p>(852) 5432 0400</p>
           </div>
           <div style={{ marginBottom: '1.5rem' }}>
             <h3 style={{ fontSize: '1.1rem', color: '#333' }}>電郵</h3>

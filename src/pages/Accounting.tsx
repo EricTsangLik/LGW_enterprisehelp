@@ -88,42 +88,121 @@ const Accounting: React.FC = () => {
           <h2 className="section-title">服務收費</h2>
           <div className="pricing-grid">
             <div className="pricing-card">
-              <h3>初創企業方案</h3>
-              <div className="price">HK$2,000<span>/月起</span></div>
-              <p>適合交易量較少的初創公司</p>
+              <h3>初創起步方案</h3>
+              <div className="price">HK$1,500<span>/年 起</span></div>
+              <p>適合剛起步的初創公司</p>
               <ul className="features-list">
-                <li>每月少於 30 筆交易</li>
-                <li>季度財務報表</li>
+                <li>年交易量少於 100 筆</li>
+                <li>基本財務報表</li>
                 <li>基本稅務諮詢</li>
                 <li>電郵支援</li>
               </ul>
               <Link to="/contact" className="btn">選擇方案</Link>
             </div>
-            <div className="pricing-card featured">
-              <h3>中小企成長方案</h3>
-              <div className="price">HK$4,500<span>/月起</span></div>
+            <div className="pricing-card">
+              <h3>標準成長方案</h3>
+              <div className="price">HK$2,500<span>/年 起</span></div>
               <p>適合業務穩步增長的公司</p>
               <ul className="features-list">
-                <li>每月少於 100 筆交易</li>
-                <li>每月財務報表</li>
-                <li>季度管理報告</li>
+                <li>年交易量少於 700 筆</li>
+                <li>完整財務報表</li>
                 <li>銀行調節服務</li>
-                <li>優先電話支援</li>
+                <li>電話及電郵支援</li>
+              </ul>
+              <Link to="/contact" className="btn">選擇方案</Link>
+            </div>
+            <div className="pricing-card featured">
+              <h3>成熟企業方案</h3>
+              <div className="price">HK$9,800<span>/年 起</span></div>
+              <p>適合交易頻繁的成熟企業</p>
+              <ul className="features-list">
+                <li>年交易量少於 2,000 筆</li>
+                <li>全面財務及管理報告</li>
+                <li>現金流分析</li>
+                <li>優先支援服務</li>
               </ul>
               <Link to="/contact" className="btn">選擇方案</Link>
             </div>
             <div className="pricing-card">
-              <h3>企業專業方案</h3>
-              <div className="price">HK$8,000<span>/月起</span></div>
-              <p>適合交易頻繁的成熟企業</p>
+              <h3>高量交易方案</h3>
+              <div className="price">聯絡我們<span></span></div>
+              <p>適合大型企業或高交易量業務</p>
               <ul className="features-list">
-                <li>每月交易無限制</li>
-                <li>全面財務及管理報告</li>
-                <li>現金流分析及預測</li>
-                <li>預算編製協助</li>
-                <li>專屬客戶經理</li>
+                <li>年交易量超過 2,000 筆</li>
+                <li>專屬會計團隊</li>
+                <li>每日/每週更新</li>
+                <li>24/7 支援</li>
               </ul>
               <Link to="/contact" className="btn">選擇方案</Link>
+            </div>
+          </div>
+
+          {/* Comparison Table */}
+          <div className="comparison-section" style={{ marginTop: '4rem' }}>
+            <h2 className='section-title'>方案比較</h2>
+            <div className="comparison-table-container">
+              <table className="comparison-table">
+                <thead>
+                  <tr>
+                    <th>服務內容</th>
+                    <th>初創起步</th>
+                    <th>標準成長</th>
+                    <th>成熟企業</th>
+                    <th>高量交易</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>年交易量</td>
+                    <td>&lt; 100 筆</td>
+                    <td>&lt; 700 筆</td>
+                    <td>&lt; 2,000 筆</td>
+                    <td>&gt; 2,000 筆</td>
+                  </tr>
+                  <tr>
+                    <td>財務報表頻率</td>
+                    <td>年度</td>
+                    <td>年度</td>
+                    <td>年度</td>
+                    <td>年度</td>
+                  </tr>
+                  <tr>
+                    <td>銀行調節</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                  </tr>
+                  <tr>
+                    <td>稅務諮詢</td>
+                    <td>基本</td>
+                    <td>全面</td>
+                    <td>全面</td>
+                    <td>高級策劃</td>
+                  </tr>
+                  <tr>
+                    <td>管理報告</td>
+                    <td>-</td>
+                    <td>季度/年度</td>
+                    <td>月度/季度/年度</td>
+                    <td>定制</td>
+                  </tr>
+                  <tr>
+                    <td>專屬客戶經理</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>✓</td>
+                    <td>專屬團隊</td>
+                  </tr>
+                  <tr>
+                    <td>支援服務</td>
+                    <td>電郵</td>
+                    <td>電話及電郵</td>
+                    <td>優先支援</td>
+                    <td>24/7 支援</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
