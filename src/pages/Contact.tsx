@@ -1,67 +1,113 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const Contact: React.FC = () => {
+  const { t } = useTranslation();
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    alert('感謝您的留言。我們會盡快回覆您。');
+    alert(t('contact.btnSend', '感謝您的留言。我們會盡快回覆您。')); // Using simple fallback if translation missing, ideally a specific key
   };
 
   return (
     <div className="container">
-      <h1>聯絡我們</h1>
+      <h1>{t('contact.title')}</h1>
       <p style={{ fontSize: '1.1rem', marginBottom: '2rem' }}>
-        我們隨時為您提供協助。如有任何關於我們服務的查詢，請隨時聯絡我們。
+        {t('contact.desc')}
       </p>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3rem' }}>
         <div>
-          <h2>保持聯繫</h2>
+          <h2>{t('contact.stayConnected')}</h2>
           <div style={{ marginBottom: '1.5rem' }}>
-            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>地址</h3>
-            <p>香港中環<br />商業道123號<br />商業廣場4樓123室</p>
+            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>{t('contact.addressTitle')}</h3>
+            <p style={{ whiteSpace: 'pre-line' }}>{t('contact.addressVal')}</p>
           </div>
           <div style={{ marginBottom: '1.5rem' }}>
-            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>電話</h3>
-            <p>(852) 5432 0400</p>
+            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>{t('contact.phoneTitle')}</h3>
+            <p>{t('contact.phoneVal')}</p>
           </div>
           <div style={{ marginBottom: '1.5rem' }}>
-            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>電郵</h3>
-            <p>info@enterprisehelp.com</p>
+            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>{t('contact.emailTitle')}</h3>
+            <p>{t('contact.emailVal')}</p>
           </div>
           <div style={{ marginBottom: '1.5rem' }}>
-            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>辦公時間</h3>
-            <p>星期一至星期五：上午 9:00 - 下午 6:00<br />星期六、星期日及公眾假期：休息</p>
+            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>{t('contact.hoursTitle')}</h3>
+            <p style={{ whiteSpace: 'pre-line' }}>{t('contact.hoursVal')}</p>
           </div>
         </div>
 
         <div>
           <div style={{ backgroundColor: '#f9f9f9', padding: '2rem', borderRadius: '8px' }}>
-            <h2>發送訊息給我們</h2>
+            <h2>{t('contact.sendMessage')}</h2>
             <form onSubmit={handleSubmit}>
               <div style={{ marginBottom: '1rem' }}>
-                <label htmlFor="name" style={{ display: 'block', marginBottom: '0.5rem' }}>姓名</label>
+                <label htmlFor="name" style={{ display: 'block', marginBottom: '0.5rem' }}>{t('contact.formName')}</label>
                 <input type="text" id="name" required style={{ width: '100%', padding: '10px', borderRadius: '4px', border: '1px solid #ccc' }} />
               </div>
               <div style={{ marginBottom: '1rem' }}>
-                <label htmlFor="email" style={{ display: 'block', marginBottom: '0.5rem' }}>電郵</label>
+                <label htmlFor="email" style={{ display: 'block', marginBottom: '0.5rem' }}>{t('contact.formEmail')}</label>
                 <input type="email" id="email" required style={{ width: '100%', padding: '10px', borderRadius: '4px', border: '1px solid #ccc' }} />
               </div>
               <div style={{ marginBottom: '1rem' }}>
-                <label htmlFor="service" style={{ display: 'block', marginBottom: '0.5rem' }}>感興趣的服務</label>
+                <label htmlFor="service" style={{ display: 'block', marginBottom: '0.5rem' }}>{t('contact.formService')}</label>
                 <select id="service" style={{ width: '100%', padding: '10px', borderRadius: '4px', border: '1px solid #ccc' }}>
-                  <option value="general">一般查詢</option>
-                  <option value="accounting">會計服務</option>
-                  <option value="taxation">稅務及審計</option>
-                  <option value="secretary">公司秘書</option>
-                  <option value="registration">成立公司</option>
+                  <option value="general">{t('contact.svcGeneral')}</option>
+                  <option value="accounting">{t('contact.svcAcc')}</option>
+                  <option value="taxation">{t('contact.svcTax')}</option>
+                  <option value="secretary">{t('contact.svcSec')}</option>
+                  <option value="registration">{t('contact.svcReg')}</option>
                 </select>
               </div>
               <div style={{ marginBottom: '1rem' }}>
-                <label htmlFor="message" style={{ display: 'block', marginBottom: '0.5rem' }}>訊息</label>
+                <label htmlFor="message" style={{ display: 'block', marginBottom: '0.5rem' }}>{t('contact.formMsg')}</label>
                 <textarea id="message" rows={5} required style={{ width: '100%', padding: '10px', borderRadius: '4px', border: '1px solid #ccc' }}></textarea>
               </div>
-              <button type="submit" className="btn" style={{ width: '100%' }}>發送訊息</button>
+              <button type="submit" className="btn" style={{ width: '100%' }}>{t('contact.btnSend')}</button>
             </form>
+          </div>
+        </div>
+      </div>
+
+      {/* FAQ Section */}
+      <div style={{ marginTop: '4rem', marginBottom: '4rem' }}>
+        <h2 style={{ textAlign: 'center', marginBottom: '2rem', fontSize: '2rem', color: '#2c3e50' }}>{t('contact.faqTitle')}</h2>
+        <div className="faq-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem', maxWidth: '1000px', margin: '0 auto', textAlign: 'left' }}>
+          <div>
+            <details style={{ marginBottom: '1.5rem', backgroundColor: '#f9f9f9', padding: '1rem', borderRadius: '8px' }}>
+              <summary style={{ fontSize: '1.1rem', color: '#2c3e50', fontWeight: 'bold', cursor: 'pointer', outline: 'none' }}>{t('contact.faq1Q')}</summary>
+              <p style={{ color: '#555', lineHeight: '1.6', margin: '1rem 0 0 0' }}>{t('contact.faq1A')}</p>
+            </details>
+            <details style={{ marginBottom: '1.5rem', backgroundColor: '#f9f9f9', padding: '1rem', borderRadius: '8px' }}>
+              <summary style={{ fontSize: '1.1rem', color: '#2c3e50', fontWeight: 'bold', cursor: 'pointer', outline: 'none' }}>{t('contact.faq2Q')}</summary>
+              <p style={{ color: '#555', lineHeight: '1.6', margin: '1rem 0 0 0' }}>{t('contact.faq2A')}</p>
+            </details>
+            <details style={{ marginBottom: '1.5rem', backgroundColor: '#f9f9f9', padding: '1rem', borderRadius: '8px' }}>
+              <summary style={{ fontSize: '1.1rem', color: '#2c3e50', fontWeight: 'bold', cursor: 'pointer', outline: 'none' }}>{t('contact.faq3Q')}</summary>
+              <p style={{ color: '#555', lineHeight: '1.6', margin: '1rem 0 0 0' }}>{t('contact.faq3A')}</p>
+            </details>
+            <details style={{ marginBottom: '1.5rem', backgroundColor: '#f9f9f9', padding: '1rem', borderRadius: '8px' }}>
+              <summary style={{ fontSize: '1.1rem', color: '#2c3e50', fontWeight: 'bold', cursor: 'pointer', outline: 'none' }}>{t('contact.faq4Q')}</summary>
+              <p style={{ color: '#555', lineHeight: '1.6', margin: '1rem 0 0 0' }}>{t('contact.faq4A')}</p>
+            </details>
+          </div>
+          <div>
+            <details style={{ marginBottom: '1.5rem', backgroundColor: '#f9f9f9', padding: '1rem', borderRadius: '8px' }}>
+              <summary style={{ fontSize: '1.1rem', color: '#2c3e50', fontWeight: 'bold', cursor: 'pointer', outline: 'none' }}>{t('contact.faq5Q')}</summary>
+              <p style={{ color: '#555', lineHeight: '1.6', margin: '1rem 0 0 0' }}>{t('contact.faq5A')}</p>
+            </details>
+            <details style={{ marginBottom: '1.5rem', backgroundColor: '#f9f9f9', padding: '1rem', borderRadius: '8px' }}>
+              <summary style={{ fontSize: '1.1rem', color: '#2c3e50', fontWeight: 'bold', cursor: 'pointer', outline: 'none' }}>{t('contact.faq6Q')}</summary>
+              <p style={{ color: '#555', lineHeight: '1.6', margin: '1rem 0 0 0' }}>{t('contact.faq6A')}</p>
+            </details>
+            <details style={{ marginBottom: '1.5rem', backgroundColor: '#f9f9f9', padding: '1rem', borderRadius: '8px' }}>
+              <summary style={{ fontSize: '1.1rem', color: '#2c3e50', fontWeight: 'bold', cursor: 'pointer', outline: 'none' }}>{t('contact.faq7Q')}</summary>
+              <p style={{ color: '#555', lineHeight: '1.6', margin: '1rem 0 0 0' }}>{t('contact.faq7A')}</p>
+            </details>
+            <details style={{ marginBottom: '1.5rem', backgroundColor: '#f9f9f9', padding: '1rem', borderRadius: '8px' }}>
+              <summary style={{ fontSize: '1.1rem', color: '#2c3e50', fontWeight: 'bold', cursor: 'pointer', outline: 'none' }}>{t('contact.faq8Q')}</summary>
+              <p style={{ color: '#555', lineHeight: '1.6', margin: '1rem 0 0 0' }}>{t('contact.faq8A')}</p>
+            </details>
           </div>
         </div>
       </div>
