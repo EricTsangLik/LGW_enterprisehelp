@@ -305,23 +305,23 @@ nav a:hover {
 
 /* Hero Images */
 .hero-home {
-  background-image: url('/path-to-home-banner.jpg'); 
+  background-image: linear-gradient(rgba(173, 209, 250, 0.5), rgba(139, 189, 247, 0.5)), url('/path-to-home-banner.jpg'); 
 }
 
 .hero-accounting {
-  background-image: url('/path-to-accounting-banner.jpg');
+  background-image: linear-gradient(rgba(173, 209, 250, 0.5), rgba(139, 189, 247, 0.5)), url('/path-to-accounting-banner.jpg');
 }
 
 .hero-taxation {
-  background-image: url('/path-to-taxation-banner.jpg'); 
+  background-image: linear-gradient(rgba(173, 209, 250, 0.5), rgba(139, 189, 247, 0.5)), url('/path-to-taxation-banner.jpg');
 }
 
 .hero-secretary {
-  background-image: url('/path-to-secretary-banner.jpg');
+  background-image: linear-gradient(rgba(173, 209, 250, 0.5), rgba(139, 189, 247, 0.5)), url('/path-to-secretary-banner.jpg');
 }
 
 .hero-registration {
-  background-image: url('/path-to-registration-banner.jpg'); 
+  background-image: linear-gradient(rgba(173, 209, 250, 0.5), rgba(139, 189, 247, 0.5)), url('/path-to-registration-banner.jpg');
 }
 
 .hero h1 {
@@ -588,6 +588,10 @@ nav a:hover {
 /* CTA Section */
 .cta-section {
   background-color: var(--primary-color);
+  background-image: linear-gradient(rgba(173, 209, 250, 0.5), rgba(139, 189, 247, 0.5)), url('/cta-background.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
   color: var(--white);
   text-align: center;
   padding: 5rem 0;

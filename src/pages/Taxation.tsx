@@ -97,8 +97,6 @@ const Taxation: React.FC = () => {
               <p>{t('taxation.plan1Target')}</p>
               <ul className="features-list">
                 <li>{t('taxation.plan1Feat1')}</li>
-                <li>{t('taxation.plan1Feat2')}</li>
-                <li>{t('taxation.plan1Feat3')}</li>
                 <li>{t('taxation.plan1Feat4')}</li>
                 <li>{t('taxation.plan1Feat5')}</li>
               </ul>
@@ -110,8 +108,6 @@ const Taxation: React.FC = () => {
               <p>{t('taxation.plan2Target')}</p>
               <ul className="features-list">
                 <li>{t('taxation.plan2Feat1')}</li>
-                <li>{t('taxation.plan2Feat2')}</li>
-                <li>{t('taxation.plan2Feat3')}</li>
                 <li>{t('taxation.plan2Feat4')}</li>
                 <li>{t('taxation.plan2Feat5')}</li>
               </ul>
@@ -123,8 +119,6 @@ const Taxation: React.FC = () => {
               <p>{t('taxation.plan3Target')}</p>
               <ul className="features-list">
                 <li>{t('taxation.plan3Feat1')}</li>
-                <li>{t('taxation.plan3Feat2')}</li>
-                <li>{t('taxation.plan3Feat3')}</li>
                 <li>{t('taxation.plan3Feat4')}</li>
                 <li>{t('taxation.plan3Feat5')}</li>
               </ul>
@@ -136,7 +130,6 @@ const Taxation: React.FC = () => {
               <p>{t('taxation.plan4Target')}</p>
               <ul className="features-list">
                 <li>{t('taxation.plan4Feat1')}</li>
-                <li>{t('taxation.plan4Feat2')}</li>
                 <li>{t('taxation.plan4Feat3')}</li>
                 <li>{t('taxation.plan4Feat4')}</li>
                 <li>{t('taxation.plan4Feat5')}</li>
@@ -212,18 +205,12 @@ const Taxation: React.FC = () => {
                 </tr>
                 <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('taxation.c2Desc')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c2Val1')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                 </tr>
-                <tr style={{ borderBottom: '1px solid #eee' }}>
-                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('taxation.c3Desc')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c3Val3')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c3Val4')}</td>
-                </tr>
+
                 <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('taxation.c4Desc')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
@@ -240,8 +227,8 @@ const Taxation: React.FC = () => {
                 </tr>
                 <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('taxation.c6Desc')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('taxation.c6Val1')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('taxation.c6Val2')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c6Val1')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c6Val2')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c6Val3')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c6Val4')}</td>
                 </tr>
@@ -254,9 +241,9 @@ const Taxation: React.FC = () => {
                 </tr>
                 <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('taxation.c8Desc')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('taxation.c8Val1')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('taxation.c8Val2')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c8Val1')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c8Val2')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c8Val3')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c8Val4')}</td>
                 </tr>
               </tbody>

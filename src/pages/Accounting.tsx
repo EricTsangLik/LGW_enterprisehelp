@@ -181,13 +181,7 @@ const Accounting: React.FC = () => {
                     <td>{t('accounting.compTax3')}</td>
                     <td>{t('accounting.compTax4')}</td>
                   </tr>
-                  <tr>
-                    <td>{t('accounting.compMgmt')}</td>
-                    <td>{t('accounting.compMgmt1')}</td>
-                    <td>{t('accounting.compMgmt2')}</td>
-                    <td>{t('accounting.compMgmt3')}</td>
-                    <td>{t('accounting.compMgmt4')}</td>
-                  </tr>
+
                   <tr>
                     <td>{t('accounting.compMgr')}</td>
                     <td>{t('accounting.compMgr1')}</td>

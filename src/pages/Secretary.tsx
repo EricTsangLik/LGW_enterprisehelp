@@ -71,7 +71,7 @@ const Secretary: React.FC = () => {
               <ul className="features-list">
                 <li>{t('secretary.plan2Feat1')}</li>
                 <li>{t('secretary.plan2Feat2')}</li>
-                <li>{t('secretary.plan2Feat3')}</li>
+                <li style={{ whiteSpace: 'pre-line' }}>{t('secretary.plan2Feat3')}</li>
                 <li>{t('secretary.plan2Feat4')}</li>
               </ul>
               <Link to="/contact" className="btn">{t('secretary.btnSelect')}</Link>
@@ -82,7 +82,7 @@ const Secretary: React.FC = () => {
               <p>{t('secretary.plan3Target')}</p>
               <ul className="features-list">
                 <li>{t('secretary.plan3Feat1')}</li>
-                <li>{t('secretary.plan3Feat2')}</li>
+                <li style={{ whiteSpace: 'pre-line' }}>{t('secretary.plan3Feat2')}</li>
                 <li>{t('secretary.plan3Feat3')}</li>
                 <li>{t('secretary.plan3Feat4')}</li>
               </ul>
@@ -214,6 +214,17 @@ const Secretary: React.FC = () => {
                 <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s10')}</td>
                   <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s10P')}</td>
+                  
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s11')}</td>
+                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s11P')}</td>
+                  
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s12')}</td>
+                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s12p')}</td>
+                  
                 </tr>
               </tbody>
             </table>

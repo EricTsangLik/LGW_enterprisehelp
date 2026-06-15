@@ -100,7 +100,7 @@ const Registration: React.FC = () => {
               <ul className="features-list">
                 <li>{t('registration.plan2Feat1')}</li>
                 <li>{t('registration.plan2Feat2')}</li>
-                <li style={{ whiteSpace: 'pre-line' }}>{t('registration.plan2Feat3')}</li>
+                <li>{t('registration.plan2Feat3')}</li>
                 <li>{t('registration.plan2Feat4')}</li>
                 <li>{t('registration.plan2Feat5')}</li>
                 <li>{t('registration.plan2Feat6')}</li>
@@ -117,7 +117,8 @@ const Registration: React.FC = () => {
                 <li>{t('registration.plan3Feat3')}</li>
                 <li>{t('registration.plan3Feat4')}</li>
                 <li>{t('registration.plan3Feat5')}</li>
-                <li style={{ whiteSpace: 'pre-line' }}>{t('registration.plan3Feat6')}</li>
+                <li>{t('registration.plan3Feat6')}</li>
+                <li>{t('registration.plan3Feat7')}</li>
               </ul>
               <Link to="/contact" className="btn">{t('registration.startNow')}</Link>
             </div>
