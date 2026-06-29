@@ -137,17 +137,19 @@ const Secretary: React.FC = () => {
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                 </tr>
-                <tr style={{ borderBottom: '1px solid #eee' }}>
-                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.compSCR')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('secretary.compSCR1')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('secretary.compSCR2')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
-                </tr>
+
                 <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.compChange')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('secretary.compChange1')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('secretary.compChange2')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('secretary.compChange3')}</td>
+                </tr>
+
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.compSCR')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('secretary.compSCR1')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('secretary.compSCR2')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                 </tr>
 
                 <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
@@ -199,6 +201,16 @@ const Secretary: React.FC = () => {
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s6')}</td>
                   <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s6P')}</td>
                 </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s10')}</td>
+                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s10P')}</td>
+                  
+                </tr>
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s11')}</td>
+                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s11P')}</td>
+                  
+                </tr>
                 <tr style={{ borderBottom: '1px solid #eee' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s7')}</td>
                   <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s7P')}</td>
@@ -211,19 +223,15 @@ const Secretary: React.FC = () => {
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s9')}</td>
                   <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s9P')}</td>
                 </tr>
-                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
-                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s10')}</td>
-                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s10P')}</td>
-                  
-                </tr>
-                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
-                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s11')}</td>
-                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s11P')}</td>
-                  
-                </tr>
-                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+
+                <tr style={{ borderBottom: '1px solid #eee' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s12')}</td>
-                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s12p')}</td>
+                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s12P')}</td>
+                </tr>
+
+                <tr style={{ borderBottom: '1px solid #eee', backgroundColor: '#f9f9f9' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.s13')}</td>
+                  <td style={{ padding: '15px', textAlign: 'right', color: '#C6A969', fontWeight: 'bold' }}>{t('secretary.s13p')}</td>
                   
                 </tr>
               </tbody>
