@@ -1,7 +1,7 @@
 import React from 'react';
 
 const WhatsAppButton: React.FC = () => {
-  const phoneNumber = '85212345678';
+  const phoneNumber = '85254320400';
   const message = 'Hello, I would like to inquire about your services.';
 
   return (
