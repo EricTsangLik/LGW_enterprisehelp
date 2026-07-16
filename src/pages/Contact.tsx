@@ -31,11 +31,19 @@ const Contact: React.FC = () => {
             <h3 style={{ fontSize: '1.1rem', color: '#333' }}>{t('contact.emailTitle')}</h3>
             <p>{t('contact.emailVal')}</p>
           </div>
+
+          <div style={{ marginBottom: '1.5rem' }}>
+            <h3 style={{ fontSize: '1.1rem', color: '#333' }}>{t('contact.wechatTitle')}</h3>
+            <p>{t('contact.wechatVal')}</p>
+          </div>
+
           <div style={{ marginBottom: '1.5rem' }}>
             <h3 style={{ fontSize: '1.1rem', color: '#333' }}>{t('contact.hoursTitle')}</h3>
             <p style={{ whiteSpace: 'pre-line' }}>{t('contact.hoursVal')}</p>
           </div>
         </div>
+
+
 
         <div>
           <div style={{ backgroundColor: '#f9f9f9', padding: '2rem', borderRadius: '8px' }}>
