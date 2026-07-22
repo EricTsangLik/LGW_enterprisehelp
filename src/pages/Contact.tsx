@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import PageLayout from '../components/PageLayout';
 
 const Contact: React.FC = () => {
   const { t } = useTranslation();
@@ -10,7 +11,12 @@ const Contact: React.FC = () => {
   };
 
   return (
-    <div className="container">
+    <PageLayout
+      seoTitle={t('contact.title')}
+      description={t('contact.desc')}
+      canonicalUrl="/contact"
+    >
+      <div className="container">
       <h1>{t('contact.title')}</h1>
       <p style={{ fontSize: '1.1rem', marginBottom: '2rem' }}>
         {t('contact.desc')}
@@ -119,7 +125,8 @@ const Contact: React.FC = () => {
           </div>
         </div>
       </div>
-    </div>
+      </div>
+    </PageLayout>
   );
 };
 

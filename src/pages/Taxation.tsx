@@ -1,12 +1,18 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import PageLayout from '../components/PageLayout';
 
 const Taxation: React.FC = () => {
   const { t } = useTranslation();
 
   return (
-    <div>
+    <PageLayout
+      seoTitle={t('taxation.title')}
+      description={t('taxation.desc')}
+      canonicalUrl="/Company-auditing"
+    >
+      <div>
       {/* Hero Section */}
       <section className="hero hero-taxation">
         <div className="container">
@@ -331,6 +337,7 @@ const Taxation: React.FC = () => {
         </div>
       </section>
     </div>
+    </PageLayout>
   );
 };
 

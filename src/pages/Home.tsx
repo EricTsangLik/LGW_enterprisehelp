@@ -1,12 +1,18 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import PageLayout from '../components/PageLayout';
 
 const Home: React.FC = () => {
   const { t } = useTranslation();
 
   return (
-    <div>
+    <PageLayout
+      seoTitle={t('home.heroTitle')}
+      description={t('home.heroDesc')}
+      canonicalUrl="/"
+    >
+      <div>
       <section className="hero hero-home">
         <div className="container">
           <h1>{t('home.heroTitle')}</h1>
@@ -136,7 +142,8 @@ const Home: React.FC = () => {
           </div>
         </section>
       </div>
-    </div>
+      </div>
+    </PageLayout>
   );
 };
 

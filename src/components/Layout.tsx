@@ -26,7 +26,7 @@ const Layout: React.FC = () => {
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <div className="logo">
             <Link to="/" onClick={closeMenu}>
-              <img src="/logo.png" alt="企業幫" style={{ height: '50px', display: 'block' }} />
+              <img src="/logo.png" alt="Enterprise Ally 企業幫" style={{ height: '50px', display: 'block' }} />
             </Link>
           </div>
           
@@ -41,6 +41,7 @@ const Layout: React.FC = () => {
               <li><Link to="/Company-secretary" onClick={closeMenu}>{t('nav.secretary')}</Link></li>
               <li><Link to="/Company-account" onClick={closeMenu}>{t('nav.accounting')}</Link></li>
               <li><Link to="/Company-auditing" onClick={closeMenu}>{t('nav.taxation')}</Link></li>
+              <li><Link to="/blog" onClick={closeMenu}>{t('nav.blog')}</Link></li>
               <li><Link to="/contact" onClick={closeMenu}>{t('nav.contact')}</Link></li>
             </ul>
             <button 
@@ -73,7 +74,7 @@ const Layout: React.FC = () => {
         <div className="container">
           <div className="footer-content">
             <div className="footer-section">
-              <h4>企業幫</h4>
+              <h4>Enterprise Ally 企業幫</h4>
               <p>{t('layout.footerDesc')}</p>
             </div>
             <div className="footer-section">
