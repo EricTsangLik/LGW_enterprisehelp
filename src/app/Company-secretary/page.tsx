@@ -3,8 +3,6 @@
 import React from 'react';
 import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
-import PageLayout from '../components/PageLayout';
-
 const Secretary: React.FC = () => {
   const { t } = useTranslation();
 
