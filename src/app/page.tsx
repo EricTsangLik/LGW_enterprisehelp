@@ -1,25 +1,21 @@
+'use client';
+
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
-import PageLayout from '../components/PageLayout';
 
 const Home: React.FC = () => {
   const { t } = useTranslation();
 
   return (
-    <PageLayout
-      seoTitle={t('home.heroTitle')}
-      description={t('home.heroDesc')}
-      canonicalUrl="/"
-    >
-      <div>
+    <div>
       <section className="hero hero-home">
         <div className="container">
           <h1>{t('home.heroTitle')}</h1>
           <p className="hero-intro" style={{ whiteSpace: 'pre-line' }}>
             {t('home.heroDesc')}
           </p>
-          <Link to="/contact" className="btn">
+          <Link href="/contact" className="btn">
             {t('home.freeConsult')}
           </Link>
         </div>
@@ -32,31 +28,31 @@ const Home: React.FC = () => {
           <div className="service-card">
             <h3>{t('home.regTitle')}</h3>
             <p>{t('home.regDesc')}</p>
-            <Link to="/Company-registration" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
+            <Link href="/Company-registration" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
           </div>
 
           <div className="service-card">
             <h3>{t('home.secTitle')}</h3>
             <p>{t('home.secDesc')}</p>
-            <Link to="/Company-secretary" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
+            <Link href="/Company-secretary" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
           </div>
 
           <div className="service-card">
             <h3>{t('home.accTitle')}</h3>
             <p>{t('home.accDesc')}</p>
-            <Link to="/Company-account" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
+            <Link href="/Company-account" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
           </div>
 
           <div className="service-card">
             <h3>{t('home.taxTitle')}</h3>
             <p>{t('home.taxDesc')}</p>
-            <Link to="/Company-auditing" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
+            <Link href="/Company-auditing" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
           </div>
 
           <div className="service-card">
             <h3>{t('home.certTitle')}</h3>
             <p>{t('home.certDesc')}</p>
-            <Link to="/contact" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
+            <Link href="/contact" className="service-link" dangerouslySetInnerHTML={{ __html: t('home.learnMore') }} />
           </div>
         </div>
 
@@ -142,8 +138,7 @@ const Home: React.FC = () => {
           </div>
         </section>
       </div>
-      </div>
-    </PageLayout>
+    </div>
   );
 };
 

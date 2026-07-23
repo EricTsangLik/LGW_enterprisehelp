@@ -1,5 +1,7 @@
+'use client';
+
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
 import PageLayout from '../components/PageLayout';
 
@@ -7,18 +9,14 @@ const Secretary: React.FC = () => {
   const { t } = useTranslation();
 
   return (
-    <PageLayout
-      seoTitle={t('secretary.title')}
-      description={t('secretary.desc')}
-      canonicalUrl="/Company-secretary"
-    >
+
       <div>
       {/* Hero Section */}
       <section className="hero hero-secretary">
         <div className="container">
           <h1>{t('secretary.title')}</h1>
           <p>{t('secretary.desc')}</p>
-          <Link to="/contact" className="btn btn-secondary">{t('secretary.startNow')}</Link>
+          <Link href="/contact" className="btn btn-secondary">{t('secretary.startNow')}</Link>
         </div>
       </section>
 
@@ -68,7 +66,7 @@ const Secretary: React.FC = () => {
                 <li>{t('secretary.plan1Feat1')}</li>
                 <li>{t('secretary.plan1Feat2')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('secretary.btnSelect')}</Link>
+              <Link href="/contact" className="btn">{t('secretary.btnSelect')}</Link>
             </div>
             <div className="pricing-card featured">
               <h3>{t('secretary.plan2Title')}</h3>
@@ -80,7 +78,7 @@ const Secretary: React.FC = () => {
                 <li style={{ whiteSpace: 'pre-line' }}>{t('secretary.plan2Feat3')}</li>
                 <li>{t('secretary.plan2Feat4')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('secretary.btnSelect')}</Link>
+              <Link href="/contact" className="btn">{t('secretary.btnSelect')}</Link>
             </div>
             <div className="pricing-card">
               <h3>{t('secretary.plan3Title')}</h3>
@@ -92,7 +90,7 @@ const Secretary: React.FC = () => {
                 <li>{t('secretary.plan3Feat3')}</li>
                 <li>{t('secretary.plan3Feat4')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('secretary.btnSelect')}</Link>
+              <Link href="/contact" className="btn">{t('secretary.btnSelect')}</Link>
             </div>
           </div>
         </div>
@@ -321,11 +319,10 @@ const Secretary: React.FC = () => {
         <div className="container">
           <h2>{t('secretary.ctaTitle')}</h2>
           <p>{t('secretary.ctaDesc')}</p>
-          <Link to="/contact" className="btn cta-btn">{t('secretary.ctaBtn')}</Link>
+          <Link href="/contact" className="btn cta-btn">{t('secretary.ctaBtn')}</Link>
         </div>
       </section>
     </div>
-    </PageLayout>
   );
 };
 

@@ -5,9 +5,9 @@ import {
 } from '@keytomic/sdk'
 
 const getHeaders = () => {
-  const apiKey = import.meta.env.VITE_KEYTOMIC_API_KEY
+  const apiKey = process.env.KEYTOMIC_API_KEY
   if (!apiKey) {
-    console.warn('VITE_KEYTOMIC_API_KEY is not defined')
+    console.warn('KEYTOMIC_API_KEY is not defined')
     return {}
   }
   return { Authorization: `Bearer ${apiKey}` }

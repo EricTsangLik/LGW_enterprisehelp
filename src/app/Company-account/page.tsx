@@ -1,5 +1,7 @@
+'use client';
+
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
 import PageLayout from '../components/PageLayout';
 
@@ -7,18 +9,14 @@ const Accounting: React.FC = () => {
   const { t } = useTranslation();
 
   return (
-    <PageLayout
-      seoTitle={t('accounting.title')}
-      description={t('accounting.desc')}
-      canonicalUrl="/Company-account"
-    >
+
       <div>
       {/* Hero Section */}
       <section className="hero hero-accounting">
         <div className="container">
           <h1>{t('accounting.title')}</h1>
           <p style={{ whiteSpace: 'pre-line' }}>{t('accounting.desc')}</p>
-          <Link to="/contact" className="btn btn-secondary">{t('accounting.startNow')}</Link>
+          <Link href="/contact" className="btn btn-secondary">{t('accounting.startNow')}</Link>
         </div>
       </section>
 
@@ -104,7 +102,7 @@ const Accounting: React.FC = () => {
                 <li>{t('accounting.plan1Feat3')}</li>
                 <li>{t('accounting.plan1Feat4')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('accounting.btnSelect')}</Link>
+              <Link href="/contact" className="btn">{t('accounting.btnSelect')}</Link>
             </div>
             <div className="pricing-card">
               <h3>{t('accounting.plan2Title')}</h3>
@@ -116,7 +114,7 @@ const Accounting: React.FC = () => {
                 <li>{t('accounting.plan2Feat3')}</li>
                 <li>{t('accounting.plan2Feat4')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('accounting.btnSelect')}</Link>
+              <Link href="/contact" className="btn">{t('accounting.btnSelect')}</Link>
             </div>
             <div className="pricing-card featured">
               <h3>{t('accounting.plan3Title')}</h3>
@@ -128,7 +126,7 @@ const Accounting: React.FC = () => {
                 <li>{t('accounting.plan3Feat3')}</li>
                 <li>{t('accounting.plan3Feat4')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('accounting.btnSelect')}</Link>
+              <Link href="/contact" className="btn">{t('accounting.btnSelect')}</Link>
             </div>
             <div className="pricing-card">
               <h3>{t('accounting.plan4Title')}</h3>
@@ -140,7 +138,7 @@ const Accounting: React.FC = () => {
                 <li>{t('accounting.plan4Feat3')}</li>
                 <li>{t('accounting.plan4Feat4')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('accounting.btnSelect')}</Link>
+              <Link href="/contact" className="btn">{t('accounting.btnSelect')}</Link>
             </div>
           </div>
 
@@ -284,11 +282,10 @@ const Accounting: React.FC = () => {
         <div className="container">
           <h2>{t('accounting.ctaTitle')}</h2>
           <p>{t('accounting.ctaDesc')}</p>
-          <Link to="/contact" className="btn cta-btn">{t('accounting.ctaBtn')}</Link>
+          <Link href="/contact" className="btn cta-btn">{t('accounting.ctaBtn')}</Link>
         </div>
       </section>
     </div>
-    </PageLayout>
   );
 };
 

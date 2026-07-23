@@ -1,9 +1,12 @@
+'use client';
+
 import React, { useState } from 'react';
-import { Link, Outlet } from 'react-router-dom';
+import Link from 'next/link';
+import Image from 'next/image';
 import { useTranslation } from 'react-i18next';
 import WhatsAppButton from './WhatsAppButton';
 
-const Layout: React.FC = () => {
+const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { t, i18n } = useTranslation();
 
@@ -25,8 +28,8 @@ const Layout: React.FC = () => {
       <header>
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <div className="logo">
-            <Link to="/" onClick={closeMenu}>
-              <img src="/logo.png" alt="Enterprise Ally 企業幫" style={{ height: '50px', display: 'block' }} />
+            <Link href="/" onClick={closeMenu}>
+              <Image src="/logo.png" alt="Enterprise Ally 企業幫" width={150} height={50} style={{ objectFit: 'contain' }} />
             </Link>
           </div>
           
@@ -36,13 +39,13 @@ const Layout: React.FC = () => {
 
           <nav className={`main-nav ${isMenuOpen ? 'open' : ''}`} style={{ display: 'flex', alignItems: 'center' }}>
             <ul>
-              <li><Link to="/" onClick={closeMenu}>{t('nav.home')}</Link></li>
-              <li><Link to="/Company-registration" onClick={closeMenu}>{t('nav.registration')}</Link></li>
-              <li><Link to="/Company-secretary" onClick={closeMenu}>{t('nav.secretary')}</Link></li>
-              <li><Link to="/Company-account" onClick={closeMenu}>{t('nav.accounting')}</Link></li>
-              <li><Link to="/Company-auditing" onClick={closeMenu}>{t('nav.taxation')}</Link></li>
-              <li><Link to="/blog" onClick={closeMenu}>{t('nav.blog')}</Link></li>
-              <li><Link to="/contact" onClick={closeMenu}>{t('nav.contact')}</Link></li>
+              <li><Link href="/" onClick={closeMenu}>{t('nav.home')}</Link></li>
+              <li><Link href="/Company-registration" onClick={closeMenu}>{t('nav.registration')}</Link></li>
+              <li><Link href="/Company-secretary" onClick={closeMenu}>{t('nav.secretary')}</Link></li>
+              <li><Link href="/Company-account" onClick={closeMenu}>{t('nav.accounting')}</Link></li>
+              <li><Link href="/Company-auditing" onClick={closeMenu}>{t('nav.taxation')}</Link></li>
+              <li><Link href="/blog" onClick={closeMenu}>{t('nav.blog')}</Link></li>
+              <li><Link href="/contact" onClick={closeMenu}>{t('nav.contact')}</Link></li>
             </ul>
             <button 
               onClick={toggleLanguage} 
@@ -65,7 +68,7 @@ const Layout: React.FC = () => {
       </header>
 
       <main className="main-content">
-        <Outlet />
+        {children}
       </main>
 
       <WhatsAppButton />
@@ -80,10 +83,10 @@ const Layout: React.FC = () => {
             <div className="footer-section">
               <h4>{t('layout.quickLinks')}</h4>
               <ul>
-                <li><Link to="/Company-registration">{t('nav.registration')}</Link></li>
-                <li><Link to="/Company-secretary">{t('nav.secretary')}</Link></li>
-                <li><Link to="/Company-account">{t('nav.accounting')}</Link></li>
-                <li><Link to="/Company-auditing">{t('nav.taxation')}</Link></li>
+                <li><Link href="/Company-registration">{t('nav.registration')}</Link></li>
+                <li><Link href="/Company-secretary">{t('nav.secretary')}</Link></li>
+                <li><Link href="/Company-account">{t('nav.accounting')}</Link></li>
+                <li><Link href="/Company-auditing">{t('nav.taxation')}</Link></li>
               </ul>
             </div>
             <div className="footer-section">

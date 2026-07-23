@@ -1,5 +1,7 @@
+'use client';
+
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
 import PageLayout from '../components/PageLayout';
 
@@ -7,18 +9,14 @@ const Registration: React.FC = () => {
   const { t } = useTranslation();
 
   return (
-    <PageLayout
-      seoTitle={t('registration.title')}
-      description={t('registration.desc')}
-      canonicalUrl="/Company-registration"
-    >
+
       <div>
       {/* Hero Section */}
       <section className="hero hero-registration">
         <div className="container">
           <h1>{t('registration.title')}</h1>
           <p>{t('registration.desc')}</p>
-          <Link to="/contact" className="btn btn-secondary">{t('registration.startNow')}</Link>
+          <Link href="/contact" className="btn btn-secondary">{t('registration.startNow')}</Link>
         </div>
       </section>
 
@@ -97,7 +95,7 @@ const Registration: React.FC = () => {
                 <li>{t('registration.plan1Feat5')}</li>
                 <li>{t('registration.plan1Feat6')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('registration.startNow')}</Link>
+              <Link href="/contact" className="btn">{t('registration.startNow')}</Link>
             </div>
             <div className="pricing-card featured">
               <h3>{t('registration.plan2Title')}</h3>
@@ -111,7 +109,7 @@ const Registration: React.FC = () => {
                 <li>{t('registration.plan2Feat5')}</li>
                 <li>{t('registration.plan2Feat6')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('registration.startNow')}</Link>
+              <Link href="/contact" className="btn">{t('registration.startNow')}</Link>
             </div>
             <div className="pricing-card">
               <h3>{t('registration.plan3Title')}</h3>
@@ -126,7 +124,7 @@ const Registration: React.FC = () => {
                 <li>{t('registration.plan3Feat6')}</li>
                 <li>{t('registration.plan3Feat7')}</li>
               </ul>
-              <Link to="/contact" className="btn">{t('registration.startNow')}</Link>
+              <Link href="/contact" className="btn">{t('registration.startNow')}</Link>
             </div>
           </div>
           <p style={{ textAlign: 'center', marginTop: '1rem', color: '#666', fontSize: '0.9rem' }}>{t('registration.disclaimer')}</p>
@@ -277,11 +275,11 @@ const Registration: React.FC = () => {
         <div className="container">
           <h2>{t('registration.ctaTitle')}</h2>
           <p>{t('registration.ctaDesc')}</p>
-          <Link to="/contact" className="btn cta-btn">{t('registration.ctaBtn')}</Link>
+          <Link href="/contact" className="btn cta-btn">{t('registration.ctaBtn')}</Link>
         </div>
       </section>
     </div>
-    </PageLayout>
+    
   );
 };
 
