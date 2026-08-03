@@ -1,6 +1,8 @@
 import { MetadataRoute } from 'next';
 import { getAllKeytomicBlogsForSitemap } from '@/lib/keytomic';
 
+export const dynamic = 'force-dynamic';
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.eally.com.hk';
 
