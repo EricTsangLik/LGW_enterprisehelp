@@ -109,24 +109,28 @@ const Secretary: React.FC = () => {
                 </tr>
               </thead>
               <tbody>
+
+              <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.compNominee')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
+                </tr>
+
               <tr style={{ borderBottom: '1px solid #eee' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.compRet')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                 </tr>
+
                 <tr style={{ borderBottom: '1px solid #eee' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.compBR')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
-                </tr>
-                <tr style={{ borderBottom: '1px solid #eee' }}>
-                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.compNominee')}</td>
-                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('secretary.compNominee1')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('secretary.compUpdateBR1')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>✓</td>
                 </tr>
+
                 <tr style={{ borderBottom: '1px solid #eee' }}>
                   <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('secretary.compUpdateBR')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>{t('secretary.compUpdateBR1')}</td>
