@@ -13,11 +13,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Enterprise Ally 企業幫",
     description: "Enterprise Ally 企業幫 - Accounting, Taxation, and Company Secretary Services in Hong Kong",
-    url: "https://www.eally.com.hk",
+    url: "https://eally.com.hk",
     siteName: "Enterprise Ally 企業幫",
     images: [
       {
-        url: "https://www.eally.com.hk/logo.png",
+        url: "https://eally.com.hk/logo.png",
         width: 800,
         height: 600,
       },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Enterprise Ally 企業幫",
     description: "Enterprise Ally 企業幫 - Accounting, Taxation, and Company Secretary Services in Hong Kong",
-    images: ["https://www.eally.com.hk/logo.png"],
+    images: ["https://eally.com.hk/logo.png"],
   },
 };
 
@@ -43,9 +43,9 @@ export default function RootLayout({
     "@type": "AccountingService",
     "name": "Enterprise Ally 企業幫",
     "alternateName": "Enterprise Ally",
-    "url": "https://www.eally.com.hk",
-    "logo": "https://www.eally.com.hk/logo.png",
-    "image": "https://www.eally.com.hk/logo.png",
+    "url": "https://eally.com.hk",
+    "logo": "https://eally.com.hk/logo.png",
+    "image": "https://eally.com.hk/logo.png",
     "telephone": "+852-12345678",
     "email": "info@eally.com.hk",
     "address": {

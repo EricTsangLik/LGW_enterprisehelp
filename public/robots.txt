@@ -14,4 +14,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://www.eally.com.hk/sitemap.xml
+Sitemap: https://eally.com.hk/sitemap.xml
