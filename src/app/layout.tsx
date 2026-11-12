@@ -46,7 +46,7 @@ export default function RootLayout({
     "url": "https://eally.com.hk",
     "logo": "https://eally.com.hk/logo.png",
     "image": "https://eally.com.hk/logo.png",
-    "telephone": "+852-12345678",
+    "telephone": "+852-68042463",
     "email": "info@eally.com.hk",
     "address": {
       "@type": "PostalAddress",
@@ -56,7 +56,7 @@ export default function RootLayout({
     "areaServed": "Hong Kong",
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+852-12345678",
+      "telephone": "+852-68042463",
       "contactType": "customer service",
       "availableLanguage": ["English", "Chinese"]
     },
