@@ -5,6 +5,9 @@ import Pagination from '@/components/Pagination';
 
 import Image from 'next/image';
 
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
+
 export const metadata = {
   title: 'Blog | Enterprise Ally 企業幫',
   description: 'Read the latest insights, news, and guides on Hong Kong corporate services, accounting, and taxation.',

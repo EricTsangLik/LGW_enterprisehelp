@@ -5,6 +5,9 @@ import Image from 'next/image';
 import { keytomic } from '@/lib/keytomic';
 import type { Metadata } from 'next';
 
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
+
 type Props = {
   params: { slug: string };
 };
