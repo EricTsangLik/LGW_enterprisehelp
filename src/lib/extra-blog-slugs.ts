@@ -32,5 +32,8 @@ export function getExtraBlogSlugs(): string[] {
     .map((s) => s.trim())
     .filter(Boolean)
 
-  return [...new Set([...EXTRA_BLOG_SLUGS, ...fromEnv])]
+  const unique = new Set<string>()
+  EXTRA_BLOG_SLUGS.forEach((slug) => unique.add(slug))
+  fromEnv.forEach((slug) => unique.add(slug))
+  return Array.from(unique)
 }
