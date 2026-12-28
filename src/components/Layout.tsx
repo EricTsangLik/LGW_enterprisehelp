@@ -33,37 +33,30 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
             </Link>
           </div>
           
-          <button className="mobile-menu-btn" onClick={toggleMenu} aria-label="Toggle menu">
-            <span className={`hamburger ${isMenuOpen ? 'open' : ''}`}></span>
-          </button>
+          <div className="header-actions">
+            <button className="mobile-menu-btn" onClick={toggleMenu} aria-label="Toggle menu">
+              <span className={`hamburger ${isMenuOpen ? 'open' : ''}`}></span>
+            </button>
 
-          <nav className={`main-nav ${isMenuOpen ? 'open' : ''}`} style={{ display: 'flex', alignItems: 'center' }}>
-            <ul>
-              <li><Link href="/" onClick={closeMenu}>{t('nav.home')}</Link></li>
-              <li><Link href="/Company-registration" onClick={closeMenu}>{t('nav.registration')}</Link></li>
-              <li><Link href="/Company-secretary" onClick={closeMenu}>{t('nav.secretary')}</Link></li>
-              <li><Link href="/Company-account" onClick={closeMenu}>{t('nav.accounting')}</Link></li>
-              <li><Link href="/Company-auditing" onClick={closeMenu}>{t('nav.taxation')}</Link></li>
-              <li><Link href="/blog" onClick={closeMenu}>{t('nav.blog')}</Link></li>
-              <li><Link href="/contact" onClick={closeMenu}>{t('nav.contact')}</Link></li>
-            </ul>
-            <button 
-              onClick={toggleLanguage} 
-              style={{
-                background: 'none', 
-                border: '1px solid var(--primary-color)', 
-                color: 'var(--primary-color)', 
-                padding: '4px 8px', 
-                borderRadius: '4px', 
-                cursor: 'pointer', 
-                marginLeft: '20px',
-                fontWeight: 'bold',
-                fontSize: '0.9rem'
-              }}
+            <nav className={`main-nav ${isMenuOpen ? 'open' : ''}`} style={{ display: 'flex', alignItems: 'center' }}>
+              <ul>
+                <li><Link href="/" onClick={closeMenu}>{t('nav.home')}</Link></li>
+                <li><Link href="/Company-registration" onClick={closeMenu}>{t('nav.registration')}</Link></li>
+                <li><Link href="/Company-secretary" onClick={closeMenu}>{t('nav.secretary')}</Link></li>
+                <li><Link href="/Company-account" onClick={closeMenu}>{t('nav.accounting')}</Link></li>
+                <li><Link href="/Company-auditing" onClick={closeMenu}>{t('nav.taxation')}</Link></li>
+                <li><Link href="/Early-bird" onClick={closeMenu}>{t('nav.earlyBird')}</Link></li>
+                <li><Link href="/blog" onClick={closeMenu}>{t('nav.blog')}</Link></li>
+                <li><Link href="/contact" onClick={closeMenu}>{t('nav.contact')}</Link></li>
+              </ul>
+            </nav>
+            <button
+              onClick={toggleLanguage}
+              className="lang-toggle"
             >
               {i18n.language === 'en' ? '中文' : 'EN'}
             </button>
-          </nav>
+          </div>
         </div>
       </header>
 
@@ -87,6 +80,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                 <li><Link href="/Company-secretary">{t('nav.secretary')}</Link></li>
                 <li><Link href="/Company-account">{t('nav.accounting')}</Link></li>
                 <li><Link href="/Company-auditing">{t('nav.taxation')}</Link></li>
+                <li><Link href="/Early-bird">{t('nav.earlyBird')}</Link></li>
               </ul>
             </div>
             <div className="footer-section">

@@ -21,6 +21,19 @@ const Home: React.FC = () => {
         </div>
       </section>
 
+      <section className="earlybird-home-banner">
+        <div className="container earlybird-home-banner-inner">
+          <div>
+            <p className="earlybird-home-kicker">{t('earlyBird.kicker')}</p>
+            <h2>{t('earlyBird.homeBannerTitle')}</h2>
+            <p>{t('earlyBird.homeBannerDesc')}</p>
+          </div>
+          <Link href="/Early-bird" className="btn">
+            {t('earlyBird.homeBannerCta')}
+          </Link>
+        </div>
+      </section>
+
       <div className="container home-section">
         <h2 className="section-title">{t('home.proServices')}</h2>
         

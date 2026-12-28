@@ -150,22 +150,45 @@ header {
 
 nav ul {
   display: flex;
-  gap: 30px;
+  gap: 22px;
 }
 
 nav a {
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--primary-color);
+  white-space: nowrap;
 }
 
 nav a:hover {
   color: var(--accent-color);
 }
 
-@media (max-width: 768px) {
+.header-actions {
+  display: flex;
+  align-items: center;
+}
+
+.lang-toggle {
+  background: none;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1100px) {
   .mobile-menu-btn {
     display: block;
+  }
+
+  .lang-toggle {
+    margin-left: 8px;
   }
 
   .main-nav {
@@ -181,7 +204,7 @@ nav a:hover {
   }
 
   .main-nav.open {
-    max-height: 400px;
+    max-height: 560px;
   }
 
   .main-nav ul {
@@ -882,4 +905,250 @@ input:focus, select:focus, textarea:focus {
   border: 1px solid #e4e4e7;
   padding: 0.65rem;
   text-align: left;
+}
+
+/* Early Bird Offer Page */
+.hero-earlybird {
+  background-image: linear-gradient(rgba(173, 209, 250, 0.5), rgba(139, 189, 247, 0.5)), url('/earlybird.jpg');
+}
+
+.earlybird-hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.earlybird-section-lead {
+  text-align: center;
+  max-width: 800px;
+  margin: -1.5rem auto 3rem;
+  color: var(--medium-gray);
+}
+
+.earlybird-about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.earlybird-about-card {
+  background: var(--white);
+  border: 1px solid #eee;
+  border-top: 4px solid var(--primary-color);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.earlybird-about-card-gold {
+  border-top-color: var(--accent-color);
+}
+
+.earlybird-about-label {
+  color: var(--accent-color);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.earlybird-about-card .features-list {
+  margin: 1.25rem 0;
+}
+
+.earlybird-gift-poster {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(180px, 0.55fr);
+  gap: 0;
+  align-items: stretch;
+  background: var(--white);
+  border: 1px solid #e6e8ec;
+  border-top: 4px solid var(--accent-color);
+  border-radius: 12px;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.earlybird-gift-poster-copy {
+  padding: 1.75rem 2rem;
+}
+
+.earlybird-gift-kicker {
+  color: var(--accent-color);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-bottom: 0.45rem;
+}
+
+.earlybird-gift-poster h3 {
+  font-size: 1.45rem;
+  margin-bottom: 0.5rem;
+}
+
+.earlybird-gift-desc {
+  margin-bottom: 0.35rem;
+  color: var(--medium-gray);
+}
+
+.earlybird-gift-poster .features-list {
+  margin: 1rem 0 0;
+}
+
+.earlybird-gift-poster-offer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 1.75rem 1.5rem;
+  border-left: 1px solid #e6e8ec;
+  background: #fafbfc;
+}
+
+.earlybird-gift-original {
+  display: block;
+  color: var(--accent-color);
+  text-decoration: line-through;
+  font-size: 0.92rem;
+}
+
+.earlybird-combo-free {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--accent-color);
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.earlybird-combo-worth {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--accent-color);
+  font-size: 0.92rem;
+}
+
+.earlybird-pricing-card {
+  padding-top: 2.6rem;
+}
+
+.earlybird-pricing-card.featured::before {
+  content: none;
+}
+
+.earlybird-card-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: var(--accent-color);
+  color: var(--white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+}
+
+.earlybird-original-price {
+  margin: 0;
+  color: var(--medium-gray);
+  text-decoration: line-through;
+  font-size: 0.95rem;
+}
+
+.earlybird-pricing-card .price {
+  margin-top: 0.4rem;
+}
+
+.earlybird-disclaimer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.earlybird-review-kicker {
+  text-align: center;
+  color: var(--accent-color);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+  margin-bottom: 0.75rem;
+}
+
+.earlybird-review-action {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.comparison-table th.earlybird-compare-featured {
+  background-color: var(--accent-color);
+  color: var(--white);
+}
+
+.earlybird-compare-yes {
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.earlybird-compare-no {
+  color: #ccc;
+}
+
+.earlybird-home-banner {
+  background: linear-gradient(90deg, #0A2647, #144272);
+  color: var(--white);
+  padding: 1.5rem 0;
+}
+
+.earlybird-home-banner h2,
+.earlybird-home-banner p {
+  color: var(--white);
+  margin-bottom: 0.35rem;
+}
+
+.earlybird-home-banner-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.earlybird-home-kicker {
+  color: var(--accent-color) !important;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .earlybird-about-grid,
+  .earlybird-gift-poster,
+  .earlybird-home-banner-inner {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .earlybird-gift-poster-offer,
+  .earlybird-home-banner-inner {
+    text-align: left;
+  }
+
+  .earlybird-gift-poster-offer {
+    border-left: none;
+    border-top: 1px solid #e6e8ec;
+  }
+
+  .earlybird-gift-poster h3 {
+    font-size: 1.3rem;
+  }
+
+  .pricing-card.featured {
+    transform: none;
+  }
 }

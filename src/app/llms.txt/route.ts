@@ -23,6 +23,7 @@ export async function GET() {
 - **Company Secretary**: Professional company secretary services to ensure statutory compliance.
 - **Accounting**: Professional bookkeeping and accounting services tailored for your business.
 - **Taxation & Auditing**: Expert tax advisory, tax return filing, and auditing arrangements.
+- **Early Bird Offer**: Discounted statutory audit services plus one year of basic company secretary service free.
 
 ## Key Information
 
@@ -38,6 +39,7 @@ export async function GET() {
 - [Company Secretary](${baseUrl}/Company-secretary)
 - [Accounting](${baseUrl}/Company-account)
 - [Taxation & Auditing](${baseUrl}/Company-auditing)
+- [Early Bird Offer](${baseUrl}/Early-bird)
 - [Blog](${baseUrl}/blog)
 - [Contact](${baseUrl}/contact)
 
