@@ -185,46 +185,32 @@ const EarlyBird: React.FC = () => {
                   <td>{t('taxation.c1Val4')}</td>
                 </tr>
                 <tr>
-                  <td>{t('taxation.c2Desc')}</td>
+                  <td>{t('earlyBird.auditCompareDocs')}</td>
+                  <td className="earlybird-compare-yes">✓</td>
+                  <td className="earlybird-compare-yes">✓</td>
+                  <td className="earlybird-compare-yes">✓</td>
+                  <td className="earlybird-compare-yes">{t('earlyBird.auditCompareDocsDetail')}</td>
+                </tr>
+                <tr>
+                  <td>{t('earlyBird.auditCompareCoord')}</td>
                   <td className="earlybird-compare-yes">✓</td>
                   <td className="earlybird-compare-yes">✓</td>
                   <td className="earlybird-compare-yes">✓</td>
                   <td className="earlybird-compare-yes">✓</td>
                 </tr>
                 <tr>
-                  <td>{t('taxation.c4Desc')}</td>
-                  <td className="earlybird-compare-yes">✓</td>
-                  <td className="earlybird-compare-yes">✓</td>
-                  <td className="earlybird-compare-yes">✓</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c4Val4')}</td>
-                </tr>
-                <tr>
-                  <td>{t('taxation.c5Desc')}</td>
+                  <td>{t('earlyBird.auditCompareFollowUp')}</td>
                   <td className="earlybird-compare-yes">✓</td>
                   <td className="earlybird-compare-yes">✓</td>
                   <td className="earlybird-compare-yes">✓</td>
                   <td className="earlybird-compare-yes">✓</td>
                 </tr>
                 <tr>
-                  <td>{t('taxation.c6Desc')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c6Val1')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c6Val2')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c6Val3')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c6Val4')}</td>
-                </tr>
-                <tr>
-                  <td>{t('taxation.c7Desc')}</td>
-                  <td className="earlybird-compare-no">{t('taxation.c7Val1')}</td>
-                  <td className="earlybird-compare-no">{t('taxation.c7Val2')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c7Val3')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c7Val4')}</td>
-                </tr>
-                <tr>
-                  <td>{t('taxation.c8Desc')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c8Val1')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c8Val2')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c8Val3')}</td>
-                  <td className="earlybird-compare-yes">{t('taxation.c8Val4')}</td>
+                  <td>{t('earlyBird.auditCompareAccounting')}</td>
+                  <td className="earlybird-compare-x">✕</td>
+                  <td className="earlybird-compare-x">✕</td>
+                  <td className="earlybird-compare-x">✕</td>
+                  <td className="earlybird-compare-x">✕</td>
                 </tr>
               </tbody>
             </table>
@@ -256,6 +242,10 @@ const EarlyBird: React.FC = () => {
                 <tr>
                   <td>{t('secretary.compRet')}</td>
                   <td className="earlybird-compare-yes">✓</td>
+                </tr>
+                <tr>
+                  <td>{t('earlyBird.secretaryCompareRecords')}</td>
+                  <td className="earlybird-compare-x">✕</td>
                 </tr>
               </tbody>
             </table>

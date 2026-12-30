@@ -248,6 +248,13 @@ const Taxation: React.FC = () => {
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c8Val3')}</td>
                   <td style={{ padding: '15px', textAlign: 'center', color: '#C6A969' }}>{t('taxation.c8Val4')}</td>
                 </tr>
+                <tr style={{ borderBottom: '1px solid #eee' }}>
+                  <td style={{ padding: '15px', fontWeight: 'bold' }}>{t('taxation.c9Desc')}</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>✕</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>✕</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>✕</td>
+                  <td style={{ padding: '15px', textAlign: 'center', color: '#ccc' }}>✕</td>
+                </tr>
               </tbody>
             </table>
           </div>

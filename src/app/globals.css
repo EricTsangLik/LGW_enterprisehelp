@@ -1099,6 +1099,12 @@ input:focus, select:focus, textarea:focus {
   color: #ccc;
 }
 
+.earlybird-compare-x {
+  color: #b0b0b0;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
 .earlybird-home-banner {
   background: linear-gradient(90deg, #0A2647, #144272);
   color: var(--white);
